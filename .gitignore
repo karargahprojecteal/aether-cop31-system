@@ -24,3 +24,11 @@ dist-ssr
 *.sln
 *.sw?
 .gemini
+
+# Android & Keystores
+*.keystore
+*.jks
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
